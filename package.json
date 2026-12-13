@@ -1,0 +1,14 @@
+{
+  "name": "poolscout-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PoolScout Agent — autonomous new-pool scout for Solana. Scans GeckoTerminal (CoinGecko) new pools, applies risk rules incl. on-chain mint/freeze authority checks, publishes a grounded brief + decision log. Built for Superteam Long Tail hackathon, AI Agents track.",
+  "scripts": {
+    "scout": "node bin/poolscout.mjs run",
+    "watch": "node bin/poolscout.mjs run --watch 60",
+    "test": "node --test",
+    "serve": "node web/server.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

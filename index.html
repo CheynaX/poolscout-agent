@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoolScout Agent — autonomous new-pool scout for Solana</title>
+<meta name="description" content="An autonomous agent that scans new Solana pools on CoinGecko/GeckoTerminal, applies risk rules including on-chain mint/freeze authority checks, and publishes a grounded brief with a full decision log.">
+<style>
+  :root{--bg:#0a0f0d;--panel:#101713;--line:#1f2b23;--ink:#e6f2e9;--mut:#8fae97;
+        --acc:#3ddc84;--watch:#ffc857;--rej:#ff6b6b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header{padding:28px 20px 8px;max-width:980px;margin:auto}
+  h1{font-family:var(--mono);font-size:30px;margin:0} h1 .dot{color:var(--acc)}
+  .sub{color:var(--mut);max-width:72ch}
+  main{max-width:980px;margin:auto;padding:12px 20px 60px}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--panel);
+    border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+  .pill{font-family:var(--mono);font-size:13px;border:1px solid var(--line);
+    border-radius:999px;padding:4px 12px}
+  .pill b{color:var(--acc)} .pill.w b{color:var(--watch)} .pill.r b{color:var(--rej)}
+  button{background:var(--acc);color:#06240f;border:0;border-radius:8px;
+    padding:9px 16px;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.5;cursor:wait}
+  .status{font-family:var(--mono);font-size:13px;color:var(--mut)}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:18px;margin:14px 0}
+  h2{font-family:var(--mono);font-size:18px;margin:0 0 10px}
+  .card{border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .meta{color:var(--mut);font-size:14px}
+  .checks{font-family:var(--mono);font-size:12.5px;margin:8px 0 0;padding:0;list-style:none}
+  .checks li{padding:2px 0;color:var(--mut)} .checks .ok{color:var(--ink)}
+  a{color:var(--acc)} code{font-family:var(--mono);font-size:12px;word-break:break-all}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  td,th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .v-ACCEPT{color:var(--acc);font-weight:700}.v-WATCH{color:var(--watch);font-weight:700}
+  .v-REJECT{color:var(--rej);font-weight:700}
+  pre{white-space:pre-wrap;font-family:var(--mono);font-size:12.5px;color:var(--mut);
+    max-height:420px;overflow:auto}
+  footer{color:var(--mut);font-size:13px;max-width:980px;margin:auto;padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>PoolScout<span class="dot">.</span>Agent</h1>
+  <p class="sub">An autonomous scout for new Solana pools. It scans CoinGecko/GeckoTerminal
+  new + trending pools on its own schedule, checks mint &amp; freeze authority on-chain,
+  applies nine risk rules, and publishes a brief where every number traces back to its source.
+  It never trades — it reports, with receipts.</p>
+</header>
+<main>
+  <div class="bar">
+    <button id="run">Run scout now</button>
+    <span class="status" id="status">agent idle — first run starts automatically…</span>
+    <span class="pill">ACCEPT <b id="c-acc">–</b></span>
+    <span class="pill w">WATCH <b id="c-watch">–</b></span>
+    <span class="pill r">REJECT <b id="c-rej">–</b></span>
+    <span class="status" id="countdown"></span>
+  </div>
+
+  <section id="featured-wrap" hidden>
+    <h2>Passed the rules</h2>
+    <div id="featured"></div>
+  </section>
+
+  <section id="misses-wrap" hidden>
+    <h2>Closest rejects — why they failed</h2>
+    <div id="misses"></div>
+  </section>
+
+  <section id="log-wrap" hidden>
+    <h2>Decision log (every pool, every verdict)</h2>
+    <div style="overflow:auto"><table>
+      <thead><tr><th>Pool</th><th>Verdict</th><th>Score</th><th>Failed checks</th><th>Source</th></tr></thead>
+      <tbody id="log"></tbody>
+    </table></div>
+  </section>
+
+  <section id="brief-wrap" hidden>
+    <h2>The brief (exactly what the agent publishes)</h2>
+    <pre id="brief"></pre>
+  </section>
+</main>
+<footer>
+  Data: CoinGecko / GeckoTerminal onchain API + Solana mainnet RPC (mint account parse).
+  Rules: liquidity ≥ $5K · FDV $10K–$5M · age 2m–48h · ≥5 buys &amp; ≥5 unique traders (1h) ·
+  sell ratio ≤ 0.75 · 1h volume ≥ $500 · mint + freeze authority renounced.
+  Unchecked authority degrades to WATCH, never ACCEPT. Not financial advice.
+</footer>
+<script type="module" src="./web/app.mjs"></script>
+</body>
+</html>
