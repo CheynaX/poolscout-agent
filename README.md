@@ -1,5 +1,7 @@
 # PoolScout Agent
 
+**▶ Live console:** https://cheynax.github.io/poolscout-agent/ · **🎬 Demo video (1:05):** https://youtu.be/pZNXYnoFbS8 · **📰 Latest brief:** [`briefs/latest.md`](briefs/latest.md)
+
 **An autonomous new-pool scout for Solana.** PoolScout scans CoinGecko/GeckoTerminal
 new + trending pools on its own schedule, checks mint & freeze authority on-chain,
 applies nine deterministic risk rules, and publishes a short brief where **every number
@@ -18,9 +20,11 @@ and posts a short daily brief."*
 
 Three independent loops run the same agent core (`src/agent/`), no human required:
 
-1. **GitHub Actions cron** (`.github/workflows/scout.yml`) — every hour it runs the
-   test suite, executes one scout run, and commits the brief + decision log to
-   [`briefs/`](briefs/). The repo history *is* the agent's publication record.
+1. **GitHub Actions cron** (`.github/workflows/scout.yml`) — scheduled hourly; each
+   run executes the test suite, runs one scout pass, and commits the brief +
+   decision log to [`briefs/`](briefs/). The repo history *is* the agent's
+   publication record. (GitHub may delay or drop scheduled runs on new repos —
+   every brief carries its own timestamp, so the record stays honest.)
 2. **CLI watch loop** — `npm run watch` repeats a run every 60 minutes locally.
 3. **Web console** — the live page runs the agent in-browser on load and re-runs
    every 10 minutes, showing a countdown to the next autonomous run.
