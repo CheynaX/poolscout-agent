@@ -1,147 +1,150 @@
 # PoolScout Brief — 2026-12-19
 
-Autonomous scan at 2026-12-19T18:15:51.929Z · 64 new Solana pools checked · **5 ACCEPT · 0 WATCH · 59 REJECT**
+Autonomous scan at 2026-12-19T21:59:59.971Z · 70 new Solana pools checked · **5 ACCEPT · 0 WATCH · 65 REJECT**
 
 ## Passed / watching
 
-### 1. RATTLE / SOL — ACCEPT (score 100/100)
+### 1. BAWK / SOL — ACCEPT (score 100/100)
 
-- DEX: pumpswap · age 16.6h · liquidity $34.2K · FDV $239.1K
-- Flow (1h): 361 buys / 287 sells · 357 unique traders · volume $26.4K · price -4.4% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $34235
-- ✅ FDV $10,000–$5,000,000 — FDV $239059
-- ✅ Age 2m–48h — 16.6h old
-- ✅ ≥ 5 buys in last hour — 361 buys / 287 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 357 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.44
-- ✅ 1h volume ≥ $500 — $26407 in 1h
-- ✅ Mint authority renounced — renounced (null on-chain)
-- ✅ Freeze authority renounced — renounced (null on-chain)
-- Mint: `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump` · Pool: `AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA`
-- Source: https://www.geckoterminal.com/solana/pools/AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA
-
-### 2. BAWK / SOL — ACCEPT (score 100/100)
-
-- DEX: pumpswap · age 22.0h · liquidity $33.9K · FDV $223.4K
-- Flow (1h): 253 buys / 225 sells · 239 unique traders · volume $26.7K · price -12.9% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $33895
-- ✅ FDV $10,000–$5,000,000 — FDV $223355
-- ✅ Age 2m–48h — 22.0h old
-- ✅ ≥ 5 buys in last hour — 253 buys / 225 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 239 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.47
-- ✅ 1h volume ≥ $500 — $26734 in 1h
+- DEX: pumpswap · age 25.7h · liquidity $40.2K · FDV $299.8K
+- Flow (1h): 978 buys / 828 sells · 649 unique traders · volume $78.7K · price -0.5% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $40229
+- ✅ FDV $10,000–$5,000,000 — FDV $299841
+- ✅ Age 2m–48h — 25.7h old
+- ✅ ≥ 5 buys in last hour — 978 buys / 828 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 649 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.46
+- ✅ 1h volume ≥ $500 — $78668 in 1h
 - ✅ Mint authority renounced — renounced (null on-chain)
 - ✅ Freeze authority renounced — renounced (null on-chain)
 - Mint: `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump` · Pool: `6W2rCGgHgS9XDFP6p3UWcjk2Q5zvceysvJj8kq9keEi2`
 - Source: https://www.geckoterminal.com/solana/pools/6W2rCGgHgS9XDFP6p3UWcjk2Q5zvceysvJj8kq9keEi2
 
-### 3. pixel / SOL — ACCEPT (score 100/100)
+### 2. RATTLE / SOL — ACCEPT (score 100/100)
 
-- DEX: pumpswap · age 47.6h · liquidity $30.3K · FDV $178.8K
-- Flow (1h): 91 buys / 61 sells · 85 unique traders · volume $6.7K · price -13.3% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $30324
-- ✅ FDV $10,000–$5,000,000 — FDV $178819
-- ✅ Age 2m–48h — 47.6h old
-- ✅ ≥ 5 buys in last hour — 91 buys / 61 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 85 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.40
-- ✅ 1h volume ≥ $500 — $6749 in 1h
+- DEX: pumpswap · age 20.4h · liquidity $35.0K · FDV $244.4K
+- Flow (1h): 198 buys / 203 sells · 230 unique traders · volume $19.8K · price 7.0% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $35013
+- ✅ FDV $10,000–$5,000,000 — FDV $244389
+- ✅ Age 2m–48h — 20.4h old
+- ✅ ≥ 5 buys in last hour — 198 buys / 203 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 230 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.51
+- ✅ 1h volume ≥ $500 — $19845 in 1h
 - ✅ Mint authority renounced — renounced (null on-chain)
 - ✅ Freeze authority renounced — renounced (null on-chain)
-- Mint: `7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump` · Pool: `HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT`
-- Source: https://www.geckoterminal.com/solana/pools/HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT
+- Mint: `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump` · Pool: `AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA`
+- Source: https://www.geckoterminal.com/solana/pools/AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA
 
-### 4. Santa / SOL — ACCEPT (score 100/100)
+### 3. Santa / SOL — ACCEPT (score 100/100)
 
-- DEX: pumpswap · age 15.0h · liquidity $24.1K · FDV $109.6K
-- Flow (1h): 572 buys / 463 sells · 420 unique traders · volume $31.0K · price 40.7% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $24074
-- ✅ FDV $10,000–$5,000,000 — FDV $109577
-- ✅ Age 2m–48h — 15.0h old
-- ✅ ≥ 5 buys in last hour — 572 buys / 463 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 420 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.45
-- ✅ 1h volume ≥ $500 — $31034 in 1h
+- DEX: pumpswap · age 18.8h · liquidity $23.9K · FDV $103.7K
+- Flow (1h): 357 buys / 219 sells · 281 unique traders · volume $20.5K · price -10.0% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $23899
+- ✅ FDV $10,000–$5,000,000 — FDV $103735
+- ✅ Age 2m–48h — 18.8h old
+- ✅ ≥ 5 buys in last hour — 357 buys / 219 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 281 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.38
+- ✅ 1h volume ≥ $500 — $20460 in 1h
 - ✅ Mint authority renounced — renounced (null on-chain)
 - ✅ Freeze authority renounced — renounced (null on-chain)
 - Mint: `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump` · Pool: `AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od`
 - Source: https://www.geckoterminal.com/solana/pools/AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od
 
-### 5. CHEPE / SOL — ACCEPT (score 100/100)
+### 4. WHOSRIGHT / SOL — ACCEPT (score 100/100)
 
-- DEX: pumpswap · age 26.2h · liquidity $11.7K · FDV $31.3K
-- Flow (1h): 101 buys / 108 sells · 89 unique traders · volume $5.5K · price 43.4% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $11711
-- ✅ FDV $10,000–$5,000,000 — FDV $31280
-- ✅ Age 2m–48h — 26.2h old
-- ✅ ≥ 5 buys in last hour — 101 buys / 108 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 89 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.52
-- ✅ 1h volume ≥ $500 — $5454 in 1h
+- DEX: pumpswap · age 11.4h · liquidity $22.8K · FDV $109.2K
+- Flow (1h): 251 buys / 230 sells · 252 unique traders · volume $14.9K · price 12.7% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $22784
+- ✅ FDV $10,000–$5,000,000 — FDV $109201
+- ✅ Age 2m–48h — 11.4h old
+- ✅ ≥ 5 buys in last hour — 251 buys / 230 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 252 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.48
+- ✅ 1h volume ≥ $500 — $14879 in 1h
 - ✅ Mint authority renounced — renounced (null on-chain)
 - ✅ Freeze authority renounced — renounced (null on-chain)
-- Mint: `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump` · Pool: `hLby9hPzHjBbWYZQbhnpeJ1yozV1iL7jCX2UvcQushy`
-- Source: https://www.geckoterminal.com/solana/pools/hLby9hPzHjBbWYZQbhnpeJ1yozV1iL7jCX2UvcQushy
+- Mint: `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump` · Pool: `FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn`
+- Source: https://www.geckoterminal.com/solana/pools/FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn
+
+### 5. Banthropic / SOL — ACCEPT (score 100/100)
+
+- DEX: pumpswap · age 7.3h · liquidity $12.1K · FDV $32.6K
+- Flow (1h): 374 buys / 270 sells · 256 unique traders · volume $19.5K · price -44.5% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $12102
+- ✅ FDV $10,000–$5,000,000 — FDV $32646
+- ✅ Age 2m–48h — 7.3h old
+- ✅ ≥ 5 buys in last hour — 374 buys / 270 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 256 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.42
+- ✅ 1h volume ≥ $500 — $19452 in 1h
+- ✅ Mint authority renounced — renounced (null on-chain)
+- ✅ Freeze authority renounced — renounced (null on-chain)
+- Mint: `2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3` · Pool: `CzGu3WootvgmcWvABbeqPWydzrQNbBXw9mt8rW7SWKvX`
+- Source: https://www.geckoterminal.com/solana/pools/CzGu3WootvgmcWvABbeqPWydzrQNbBXw9mt8rW7SWKvX
 
 ## Closest rejects (why they failed)
 
 ### 1. Pnut / SOL — REJECT (score 89/100)
 
-- DEX: raydium · age 18699.2h · liquidity $692.6K · FDV $3.58M
-- Flow (1h): 15 buys / 21 sells · 27 unique traders · volume $2.6K · price -0.4% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $692643
-- ✅ FDV $10,000–$5,000,000 — FDV $3578278
-- ❌ Age 2m–48h — 18699.2h old
-- ✅ ≥ 5 buys in last hour — 15 buys / 21 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 27 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.58
-- ✅ 1h volume ≥ $500 — $2567 in 1h
+- DEX: raydium · age 18702.9h · liquidity $763.7K · FDV $4.26M
+- Flow (1h): 27 buys / 34 sells · 30 unique traders · volume $19.7K · price 1.4% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $763690
+- ✅ FDV $10,000–$5,000,000 — FDV $4263155
+- ❌ Age 2m–48h — 18702.9h old
+- ✅ ≥ 5 buys in last hour — 27 buys / 34 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 30 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.56
+- ✅ 1h volume ≥ $500 — $19657 in 1h
 - ✅ Mint authority renounced — renounced (null on-chain)
 - ✅ Freeze authority renounced — renounced (null on-chain)
 - Mint: `2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump` · Pool: `4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i`
 - Source: https://www.geckoterminal.com/solana/pools/4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i
 
-### 2. Punch / SOL — REJECT (score 89/100)
+### 2. AgenC / SOL — REJECT (score 89/100)
 
-- DEX: pumpswap · age 7617.2h · liquidity $247.8K · FDV $1.15M
-- Flow (1h): 25 buys / 60 sells · 60 unique traders · volume $12.3K · price 1.6% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $247768
-- ✅ FDV $10,000–$5,000,000 — FDV $1151725
-- ❌ Age 2m–48h — 7617.2h old
-- ✅ ≥ 5 buys in last hour — 25 buys / 60 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 60 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.71
-- ✅ 1h volume ≥ $500 — $12271 in 1h
-- ✅ Mint authority renounced — renounced (null on-chain)
-- ✅ Freeze authority renounced — renounced (null on-chain)
-- Mint: `NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump` · Pool: `A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq`
-- Source: https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq
-
-### 3. AgenC / SOL — REJECT (score 89/100)
-
-- DEX: pumpswap · age 5586.2h · liquidity $233.0K · FDV $3.25M
-- Flow (1h): 566 buys / 127 sells · 316 unique traders · volume $28.3K · price -6.5% (1h)
-- ✅ Liquidity ≥ $5,000 — reserve $233032
-- ✅ FDV $10,000–$5,000,000 — FDV $3250647
-- ❌ Age 2m–48h — 5586.2h old
-- ✅ ≥ 5 buys in last hour — 566 buys / 127 sells (1h)
-- ✅ ≥ 5 unique traders (1h) — 316 unique traders
-- ✅ Sell ratio ≤ 0.75 — sell ratio 0.18
-- ✅ 1h volume ≥ $500 — $28347 in 1h
+- DEX: pumpswap · age 5589.9h · liquidity $234.2K · FDV $3.24M
+- Flow (1h): 622 buys / 102 sells · 328 unique traders · volume $54.1K · price -10.1% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $234235
+- ✅ FDV $10,000–$5,000,000 — FDV $3243491
+- ❌ Age 2m–48h — 5589.9h old
+- ✅ ≥ 5 buys in last hour — 622 buys / 102 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 328 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.14
+- ✅ 1h volume ≥ $500 — $54068 in 1h
 - ✅ Mint authority renounced — renounced (null on-chain)
 - ✅ Freeze authority renounced — renounced (null on-chain)
 - Mint: `5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump` · Pool: `BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1`
 - Source: https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1
 
+### 3. Punch / SOL — REJECT (score 89/100)
+
+- DEX: pumpswap · age 7621.0h · liquidity $230.2K · FDV $968.6K
+- Flow (1h): 62 buys / 51 sells · 85 unique traders · volume $14.5K · price -0.6% (1h)
+- ✅ Liquidity ≥ $5,000 — reserve $230152
+- ✅ FDV $10,000–$5,000,000 — FDV $968613
+- ❌ Age 2m–48h — 7621.0h old
+- ✅ ≥ 5 buys in last hour — 62 buys / 51 sells (1h)
+- ✅ ≥ 5 unique traders (1h) — 85 unique traders
+- ✅ Sell ratio ≤ 0.75 — sell ratio 0.45
+- ✅ 1h volume ≥ $500 — $14493 in 1h
+- ✅ Mint authority renounced — renounced (null on-chain)
+- ✅ Freeze authority renounced — renounced (null on-chain)
+- Mint: `NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump` · Pool: `A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq`
+- Source: https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq
+
 ## Why pools failed this run
 
-- age: 47/64 pools
-- fdv-band: 45/64 pools
-- liquidity: 42/64 pools
-- volume: 36/64 pools
-- traders: 26/64 pools
-- buys: 10/64 pools
+- age: 65/70 pools
+- fdv-band: 51/70 pools
+- liquidity: 46/70 pools
+- volume: 32/70 pools
+- traders: 25/70 pools
+- buys: 18/70 pools
+- sell-pressure: 4/70 pools
+- mint-authority: 1/70 pools
+- freeze-authority: 1/70 pools
 
 ## Provenance
 
